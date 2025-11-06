@@ -1,0 +1,453 @@
+ @import url('https://fonts.googleapis.com/css2?family=Baloo+2:wght@400..800&family=Poppins:wght@400;600&display=swap');
+
+ * {
+     margin: 0;
+     padding: 0;
+     box-sizing: border-box;
+ }
+
+ html,
+ body {
+     /* width: 100%; */
+     /* height: 100%; */
+     overflow-x: hidden;
+     font-family: "Poppins", sans-serif;
+ }
+
+ .bg-main {
+     position: relative;
+ }
+
+ .bg-color {
+     /* background: linear-gradient(to right, #ff9468 70%, #ff8961 100%); */
+     background-color: #E5E0D8;
+     width: 100vw;
+     /* height: 650px; */
+     display: flex;
+     align-items: center;
+     justify-content: center;
+     position: relative;
+ }
+
+ .slider-container {
+     width: 100%;
+     overflow: hidden;
+     position: relative;
+ }
+
+ #sliderTrack {
+     display: flex;
+     transition: transform 0.6s ease-in-out;
+     width: 300%;
+     /* 3 slides */
+ }
+
+ .slide-block {
+     width: 100vw;
+     flex-shrink: 0;
+     display: flex;
+     align-items: center;
+     justify-content: center;
+     gap: 40px;
+     flex-wrap: wrap;
+     padding: 20px;
+ }
+
+ .slide img {
+     max-width: 100%;
+     height: auto;
+     filter: drop-shadow(2px 5px 5px grey);
+ }
+
+ .slide-text {
+     display: flex;
+     flex-direction: column;
+     gap: 25px;
+ }
+
+ h2.stroke-heading {
+     font-size: 30px;
+     font-weight: 600;
+     color: black;
+     opacity: 0;
+     bottom: -20px;
+     animation: fadeIn 3s ease forwards;
+     position: relative;
+ }
+
+ h2.stroke-heading::after {
+     content: '';
+     position: absolute;
+     left: 0;
+     bottom: -5px;
+     width: 80px;
+     height: 6px;
+     background-color: red;
+     border-radius: 50%;
+     transform: rotate(-5deg);
+ }
+
+ .slide-text p {
+     font-size: 16px;
+     color: rgb(71, 69, 69);
+     opacity: 0;
+     transform: translateY(20px);
+     animation: slideUp 2s ease forwards;
+     animation-delay: 1.5s;
+ }
+
+ svg {
+     width: 100%;
+     height: 150px;
+ }
+
+ .animated-text2 {
+     font-size: 70px;
+     font-family: "Baloo 2", cursive;
+     fill: transparent;
+     stroke: black;
+     stroke-width: 1;
+     stroke-dasharray: 400;
+     stroke-dashoffset: 400;
+     animation: textAnimation 4s ease forwards;
+ }
+
+ @keyframes textAnimation {
+     to {
+         stroke-dashoffset: 0;
+         fill: black;
+         text-shadow: 2px 2px 5px white;
+     }
+ }
+
+ @keyframes fadeIn {
+     to {
+         opacity: 1;
+         text-shadow: 2px 2px 5px white;
+     }
+ }
+
+ @keyframes slideUp {
+     to {
+         opacity: 1;
+         transform: translateY(0);
+
+     }
+ }
+
+ .next-btn {
+     position: absolute;
+     bottom: 20px;
+     right: 30px;
+     z-index: 10;
+ }
+
+ @media (max-width: 1068px) {
+     .slide-block {
+         flex-direction: column;
+         text-align: center;
+     }
+
+     .bg-color {
+         /* background: linear-gradient(to right, #ff9468 70%, #ff8961 100%);
+          */
+     background-color: #E5E0D8;
+
+         width: 100vw;
+         /* height: 890px; */
+         display: flex;
+         align-items: center;
+         justify-content: center;
+         position: relative;
+     }
+
+     h2.stroke-heading {
+         font-size: 30px;
+         font-weight: 600;
+         color: black;
+         text-align: start;
+         opacity: 0;
+         animation: fadeIn 3s ease forwards;
+         position: relative;
+     }
+
+ }
+
+ .custom-shape-divider-bottom-1750488578 {
+     position: absolute;
+     bottom: -1px;
+     left: 0;
+     width: 100%;
+     overflow: hidden;
+     line-height: 0;
+     transform: rotate(180deg);
+ }
+
+ .custom-shape-divider-bottom-1750488578 svg {
+     position: relative;
+     display: block;
+     width: calc(168% + 1.3px);
+     height: 140px;
+ }
+
+ .custom-shape-divider-bottom-1750488578 .shape-fill {
+     fill: #FFFFFF;
+ }
+
+ button.next-btn {
+     position: relative;
+     top: -40px;
+     left: 30px;
+     outline: none;
+     border: none;
+     background-color: rgba(0, 0, 0, 0.2);
+     backdrop-filter: blur(80%);
+     padding: 5px 8px;
+     border-radius: 20px;
+     text-transform: uppercase;
+     font-family: "Baloo 2", cursive;
+     font-size: 20px;
+     filter: drop-shadow(2px 5px 5px grey);
+     display: flex;
+     box-shadow: 1px 1px 2px white;
+ }
+
+ .arrow {
+     width: 30px;
+     animation: Blip 3s ease-in-out infinite;
+ }
+
+ @keyframes Blip {
+     0% {
+         filter: drop-shadow(0 0 0 white);
+     }
+
+     50% {
+         filter: drop-shadow(1px 1px 3px white);
+     }
+
+     100% {
+         filter: drop-shadow(0 0 0 white);
+     }
+ }
+
+ /* this is categories div styling  */
+ .container-catgari2 {
+     margin: 5px 5px;
+     height: 130px;
+     width: 380px;
+     border-radius: 100px;
+     transition: 0.3s ease-in-out;
+
+ }
+
+ .main-categori {
+     background-size: auto;
+     justify-content: center;
+     margin-bottom: 10px;
+     margin-left: 1px;
+     margin-top:20px;
+
+ }
+
+ #main-cate-title {
+     padding: 50px 0 0 20px;
+     position: relative;
+     bottom: 15px;
+     font-family: "Baloo 2", cursive;
+ }
+
+ #main-cate-title i {
+     padding: 0 0 0 15px;
+     transform: rotate(30deg);
+ }
+
+ .cate-imges {
+     height: 130px;
+     width: 365px;
+     border-radius: 100px;
+     transition: 0.3s ease-in-out;
+
+ }
+
+ .container-catgari2:hover {
+
+     /* .cate-imges:hover {
+         transform: scale(1.1);
+     } */
+
+         transform: scale(1.1,1.1);
+     
+    
+     .cate-name {
+         position: relative;
+         width: 160px;
+         top: -100px;
+         left: 180px;
+         transition: 0.4s ease;
+
+     }
+
+     .cate-name h5 {
+         color: #fa8d11;
+         font-weight: 900;
+     }
+
+     .cate-arrow {
+         background: #fa8d11;
+     }
+
+ }
+
+
+ .cate-name {
+     position: relative;
+     width: 100px;
+     top: -100px;
+     left: 160px;
+     color: white;
+     font-style: normal;
+     font-weight: 500;
+     font-family: "Baloo 2", cursive;
+ }
+
+ .cate-arrow {
+     padding: 10px;
+     border-radius: 50%;
+     position: relative;
+     left: 100px;
+     bottom: 40px;
+     background: white;
+     color: black;
+ }
+
+ /* this ends here  */
+
+ /* this is pets food catogori  */
+         .category-card {
+      border-radius: 1rem;
+      background: #fff;
+      padding: 2rem 1rem;
+      text-align: center;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    .category-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 0.5rem 1rem rgba(0,0,0,0.1);
+    }
+    .category-icon {
+      font-size: 3rem;
+      margin-bottom: 1rem;
+    }
+ /* ensd hereeee */
+
+ /* this is pet-food cta  */
+ .pet-food {
+     background: red;
+     margin: 10px 0;
+ }
+
+ .pet-food-d {
+     margin: 30px 0;
+     /* background: url('../images/bg.jpg'); */
+     background-color: #E5E0D8;
+
+     background-repeat: no-repeat;
+     background-size: cover;
+     /* border-radius: 30px; */
+ }
+
+ .pet-food-d img {
+     width: 350px;
+     margin: 10px 0;
+     border-radius: 30px;
+     transition: 0.4s ease-in-out;
+ }
+
+ .pet-food-d img:hover {
+     transform: scale(1.1, 1.1);
+ }
+
+ /* ends here  */
+ .slider {
+     /* background: url('../images/bg.jpg'); */
+      background-color:   #E5E0D8;
+     border-radius: 30px;
+     margin-bottom: 20px;
+
+ }
+
+ .slider img {
+     width: 200px;
+     height: 200px;
+     border-radius: 50%;
+     margin: 5px 45px;
+     transition: 0.4s ease-in-out;
+     border: 1px solid black;
+
+ }
+
+ .slider img:hover {
+     transform: scale(1.1, 1.1);
+ }
+
+
+
+
+
+.food-catt{
+     background-color: #E5E0D8;
+    
+}
+
+
+
+.magic-btn {
+    display: inline-block;
+    padding: 12px 28px;
+    font-size: 18px;
+    font-weight: 600;
+    color: #fff;
+    background: linear-gradient(45deg, #ff6a00, #ee0979, #8e2de2);
+    background-size: 300% 300%;
+    border: none;
+    border-radius: 50px;
+    text-decoration: none;
+    cursor: pointer;
+    box-shadow: 0 0 15px rgba(255, 100, 200, 0.6),
+                0 0 25px rgba(255, 100, 200, 0.4);
+    transition: all 0.3s ease;
+    animation: gradientShift 6s ease infinite;
+}
+
+.magic-btn:hover {
+    transform: scale(1.08);
+    box-shadow: 0 0 20px rgba(255, 255, 255, 0.9),
+                0 0 40px rgba(255, 0, 150, 0.8);
+}
+
+/* Magical Gradient Animation */
+@keyframes gradientShift {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+
+
+
+.pagination .active .page-link {
+  background-color: #4e8cff; /* Your theme color */
+  border-color: #4e8cff;
+  color: white;
+}
+.pagination .page-link {
+  color: #333;
+  border-radius: 50px;
+  margin: 0 2px;
+  transition: background 0.2s;
+}
+
+.pagination .page-link:hover {
+  background-color: #e8f0ff;
+}
